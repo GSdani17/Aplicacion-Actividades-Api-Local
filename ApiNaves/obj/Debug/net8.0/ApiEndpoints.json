@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "login",
+        "Type": "ApiNaves.Models.LoginUsuario",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiNaves.Controllers.PermisosController",
+    "Method": "GetActividades",
+    "RelativePath": "api/Permisos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiNaves.Controllers.PermisosController",
+    "Method": "AceptarPermiso",
+    "RelativePath": "api/Permisos/aceptar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ApiNaves.Models.SolicitudPermiso",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiNaves.Controllers.PermisosController",
+    "Method": "RechazarPermiso",
+    "RelativePath": "api/Permisos/rechazar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ApiNaves.Models.SolicitudPermiso",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

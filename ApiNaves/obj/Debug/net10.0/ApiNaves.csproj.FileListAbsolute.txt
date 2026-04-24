@@ -1,0 +1,8 @@
+C:\Users\administrator\Desktop\ApiNaves\ApiNaves\obj\Debug\net10.0\ApiNaves.csproj.AssemblyReference.cache
+C:\Users\administrator\Desktop\ApiNaves\ApiNaves\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\administrator\Desktop\ApiNaves\ApiNaves\obj\Debug\net10.0\ApiNaves.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\administrator\Desktop\ApiNaves\ApiNaves\obj\Debug\net10.0\ApiNaves.AssemblyInfoInputs.cache
+C:\Users\administrator\Desktop\ApiNaves\ApiNaves\obj\Debug\net10.0\ApiNaves.AssemblyInfo.cs
+C:\Users\administrator\Desktop\ApiNaves\ApiNaves\obj\Debug\net10.0\ApiNaves.csproj.CoreCompileInputs.cache
+C:\Users\administrator\Desktop\ApiNaves\ApiNaves\obj\Debug\net10.0\ApiNaves.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\administrator\Desktop\ApiNaves\ApiNaves\obj\Debug\net10.0\ApiNaves.MvcApplicationPartsAssemblyInfo.cache
